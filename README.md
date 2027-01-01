@@ -4,7 +4,12 @@
 
 A free Mac app that shows what is filling your disk, then opens the right folder in Finder so you can deal with it.
 
-**[Download the latest version](../../releases/latest)** · macOS 13 or later · Apple silicon and Intel
+### [Download the latest version](../../releases/latest)
+
+macOS 13 or later · Apple silicon and Intel
+
+<a href="https://paypal.me/ikromin"><img src="Docs/donate.svg" height="30" alt="Donate with PayPal"></a>
+<br><br>
 
 ![Folders drawn as blocks sized by the space they use, next to a list sorted by size](Docs/home.png)
 
