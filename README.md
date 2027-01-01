@@ -8,7 +8,7 @@ A free Mac app that shows what is filling your disk, then opens the right folder
 
 macOS 13 or later · Apple silicon and Intel
 
-<a href="https://paypal.me/ikromin"><img src="Docs/donate.svg" height="30" alt="Donate with PayPal"></a>
+<a href="https://paypal.me/ikromin"><img src="Docs/coffee.svg" height="30" align="center" alt="Found some space? Shout me a coffee"></a> <sub>via PayPal</sub>
 <br><br>
 
 ![Folders drawn as blocks sized by the space they use, next to a list sorted by size](Docs/home.png)
@@ -79,7 +79,7 @@ logo and header, and `Scripts/make-screenshots.sh` makes the pictures above from
 
 Spaceloupe is free, whether or not you donate. If it helped you and you'd like to say thanks, you can leave a donation. It doesn't unlock anything.
 
-[![Donate with PayPal](Docs/donate.svg)](https://paypal.me/ikromin)
+<a href="https://paypal.me/ikromin"><img src="Docs/coffee.svg" align="center" alt="Found some space? Shout me a coffee"></a> <sub>via PayPal</sub>
 
 ## License
 
