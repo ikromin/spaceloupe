@@ -70,6 +70,12 @@ permission should carry over between your builds. Without one, remove the app fr
 The code is in two parts: `Sources/SpaceloupeCore` scans and measures, and `Sources/Spaceloupe` is the interface. `Art/render.mjs` draws the
 logo and header, and `Scripts/make-screenshots.sh` makes the pictures above from made-up data.
 
+## Support Spaceloupe
+
+Spaceloupe is free, whether or not you donate. If it helped you and you'd like to say thanks, you can leave a donation. It doesn't unlock anything.
+
+[![Donate with PayPal](Docs/donate.svg)](https://paypal.me/ikromin)
+
 ## License
 
 Anyone can run Spaceloupe for free, including at work.
